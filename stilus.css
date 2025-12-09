@@ -1,0 +1,49 @@
+main{
+    display: grid;
+    grid-template-areas: 
+    'h h'
+    'ar n'
+    'as f';
+}
+
+
+header{
+    grid-area: h;
+    width: 10%;
+}
+div#minecraft_logo{
+    font-size: 10px;
+    
+}
+body{
+    background-image: url(kepek/overworld/dirt.png);
+    display: block;
+}
+nav{
+    grid-area: n;
+    text-align: left;
+    
+}
+article{
+    grid-area: ar;
+    background-image: url(kepek/bright_stone.png);
+    
+}
+h1, h2, p{
+    text-align: left;
+}
+
+ div#daylight_cycle_gif{
+    text-align: right;
+ }
+article img{
+    text-align: right;
+}
+aside{
+    grid-area: as;
+    background-image: url(kepek/bright_stone.png);
+}
+footer{
+    grid-area: f;
+    text-align: center;
+}
